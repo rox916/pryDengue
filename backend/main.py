@@ -5,6 +5,8 @@ from .login import database
 from . import routes
 from . import dengue_routes  # Usamos la importación relativa correcta
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 app.add_middleware(
